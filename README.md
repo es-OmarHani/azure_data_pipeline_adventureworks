@@ -133,13 +133,12 @@ azure-data-pipeline-adventureworks/
 ├── synapse/
 │   └── external_tables.sql
 │
-├── images/
-│   ├── adf_pipeline.png
-│   ├── synapse_view.png
-│   ├── powerbi_dashboard.png
-│   └── system_architecture.png
-│
-└── .gitignore
+└── images/
+    ├── adf_pipeline.png
+    ├── synapse_view.png
+    ├── powerbi_dashboard.png
+    └── system_architecture.png
+
 ```
 
 ---
@@ -149,7 +148,7 @@ azure-data-pipeline-adventureworks/
 ### **1. Set up Self-Hosted Integration Runtime**
 - Download from ADF Integration Runtime panel.  
 - Register using the ADF key.  
-- Allow firewall port (default: **8060**).
+- Allow firewall port (default: **1433**).
 
 ### **2. Create Linked Services**
 - SQL Server (on-prem)  
